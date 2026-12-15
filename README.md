@@ -23,11 +23,6 @@
 [![Official Download Page](https://img.shields.io/badge/Website-Download_Page-C8A45D?style=for-the-badge&logo=githubpages&logoColor=white)](https://ahmeddsobhh-dotcom.github.io/Noor-Tareeqak/)
 
 <br/>
-### التحميل المباشر
-
-[![تحميل للأندرويد APK](https://img.shields.io/badge/Android-تحميل%20نسخة%20الأندرويد%20(APK)-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ahmeddsobhh-dotcom/Noor-Tareeqak/releases/latest)
-&nbsp;&nbsp;
-[![تحميل للويندوز EXE](https://img.shields.io/badge/Windows-تحميل%20نسخة%20الويندوز%20(EXE)-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/ahmeddsobhh-dotcom/Noor-Tareeqak/releases/latest)
 
 </div>
 
