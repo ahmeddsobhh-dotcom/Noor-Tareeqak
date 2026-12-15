@@ -10,12 +10,19 @@
 
 **رفيقك اليومي للقرآن الكريم، التلاوات الخاشعة، الأذكار، ومواقيت الصلاة — بتصميم عصري هادئ وسريع للأندرويد والويندوز.**
 
-[![أحدث إصدار](https://img.shields.io/github/v/release/ahmeddsobhh-dotcom/Noor-Tareeqak?label=%D8%A3%D8%AD%D8%AF%D8%AB%20%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1&color=d4af37&style=for-the-badge)](https://github.com/ahmeddsobhh-dotcom/Noor-Tareeqak/releases/latest)
-[![إجمالي التحميلات](https://img.shields.io/github/downloads/ahmeddsobhh-dotcom/Noor-Tareeqak/total?label=%D8%A7%D9%84%D8%AA%D8%AD%D9%85%D9%8A%D9%84%D8%A7%D8%AA&color=1e293b&style=for-the-badge)](https://github.com/ahmeddsobhh-dotcom/Noor-Tareeqak/releases)
-![مجاني بدون إعلانات](https://img.shields.io/badge/%D9%85%D8%AC%D8%A7%D9%86%D9%8A%20100%25-%D8%A8%D8%AF%D9%88%D9%86%20%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D8%A7%D8%AA-10b981?style=for-the-badge)
+![Free & No Ads](https://img.shields.io/badge/100%25_Free-No_Ads-2ea44f?style=flat-square)
+![Platforms](https://img.shields.io/badge/Platforms-Android_%26_Windows-0078D6?style=flat-square)
+![Offline Ready](https://img.shields.io/badge/Offline-Supported-C8A45D?style=flat-square)
 
-<br />
+<br/>
 
+[![Download Android APK](https://img.shields.io/badge/Android-Download_APK-2ea44f?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ahmeddsobhh-dotcom/Noor-Tareeqak/releases/latest)
+&nbsp;
+[![Download Windows EXE](https://img.shields.io/badge/Windows-Download_EXE-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/ahmeddsobhh-dotcom/Noor-Tareeqak/releases/latest)
+&nbsp;
+[![Official Download Page](https://img.shields.io/badge/Website-Download_Page-C8A45D?style=for-the-badge&logo=githubpages&logoColor=white)](https://ahmeddsobhh-dotcom.github.io/Noor-Tareeqak/)
+
+<br/>
 ### التحميل المباشر
 
 [![تحميل للأندرويد APK](https://img.shields.io/badge/Android-تحميل%20نسخة%20الأندرويد%20(APK)-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ahmeddsobhh-dotcom/Noor-Tareeqak/releases/latest)
